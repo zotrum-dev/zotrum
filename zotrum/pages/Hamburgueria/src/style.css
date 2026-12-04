@@ -38,6 +38,10 @@ html{
 
 @media (min-width:700px) {
 
+    /* body .WhtasApp {
+        
+    } */
+
     body .containerHeader{
         padding:1.5rem 20px 4rem 20px;
     }
@@ -159,7 +163,7 @@ body {
     justify-content:center;
     align-items:center;
     position: fixed;
-    top:58ch;
+    bottom:2rem;
     right:1rem;
     background-color:#25d366;
     width:4rem;
