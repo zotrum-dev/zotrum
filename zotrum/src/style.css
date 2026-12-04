@@ -167,6 +167,8 @@ body {
 
 body p{
     max-width:65ch;
+    margin-bottom:1rem;
+    font-family: "inter", sans-serif;
 }
 /* body>* {
     outline: 1px solid blue;
@@ -190,7 +192,11 @@ main>* {
 
 
 
-section h1, h2, h3, h4{ font-family:sans-serif}
+section h1, h2, h3, h4{
+     font-family:"Poppins", sans-serif;
+     line-height:1.1;
+     max-width:800px;
+    }
 
 header{
     padding:20px clamp(20px, 5vw, 40px);
@@ -280,7 +286,7 @@ header{
        
     font-size: clamp(2rem, 6vw, 3.5rem);
     color:var(--corTexto);
-    margin-bottom:2rem;
+    line-height: 1.1;
     animation-name: h1;
     animation-duration: 2s;
     transition: animation-duration 5s ;
@@ -687,6 +693,11 @@ section div {
 
 }
 
+.manutencao h3{
+    text-align:center;
+    margin:auto auto 8px auto;
+}
+
 .manutencao p{
     margin:1rem auto 0 auto;
 }
@@ -793,21 +804,49 @@ section div {
 
 /* 1º Container a pertencer a seção sobre */
 
-
+.sobre2 h2{
+    text-align:center;
+    margin:5rem auto 16px auto;
+    
+}
 
 .sobre2 p{
     font-size:18px;
+    margin:auto auto 1rem auto;
+    text-align:center;
    
 }
 
 /* 2º Container a pertencer o container sobre2 */
 
-.sobre3 {
+.formSobre{
+    max-width:650px;
+    margin:auto;
+    margin-bottom:1.7rem;
+}
+
+.formSobre input {
+    width:100%;
+    padding:12px 16px;
+    height:44px;
+    border:none;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.2);
+    border-radius:8px;
+    transition: transform 0.3s;
+}
+
+.formSobre input:focus{
+    outline:none;
+    box-shadow: 0px 4px 12px rgba(0,0,0,0.6);
+    transform: scale(1.05);
+    
+}
+
+.containerCardSobre {
     display:grid;
-    grid-template-columns:minmax(0, 1fr);
+    grid-template-columns:var(--cln);
     justify-content:center;
-    align-items:stretch;
-    gap:0 2rem;
+    gap:1.5rem;
     padding:0;
     
     
@@ -815,52 +854,76 @@ section div {
 
 }
 
-.sobre3 > div{
+.cardSobre{
     /* outline:1px solid red; */
     background-color:var(--cards);
     border:3px solid var(--bordaCard);
     color:var(--corTexto);
     box-shadow:var(--sombras);
+    text-align:left;
+    padding:0;
+    margin:0 auto 0 auto;
+    max-width:20rem;
+    transition: transform 0.3s;
+    animation-name: cardPages;
+    animation-duration: 1s;
+  
+}
+
+@keyframes cardPages {
+    from {
+        transform: translateY(-20px);
+        opacity:0;
+    }
+    to {
+        transform: translateY(0px);
+        opacity:1;
+    }
+}
+
+.sobreIMG{
+    padding:0;
+    margin:0;
+}
+
+.sobreIMG img{
+    width:100%;
+    height:15rem;
+    object-fit:cover;
+    border-top-left-radius: 8px;
+    border-top-right-radius: 8px;
+}
+
+.sobreTexto{
+    /* outline:1px solid green; */
+    border-radius:0;
+    text-align:left;
+    height:15rem;
+    margin:0;
+    padding:20px;
+}
+
+
+.sobreTexto p{
+    text-align:left;
+}
+
+
+.cardSobre ul{
     
-
+    list-style:none;
+    /* outline:1px solid green; */
+    padding:20px;
+    margin:0;
 }
 
-.sobre3 h3{
-
-    font-size:clamp(1.1rem, 5vw, 1.5rem);
-    
-}
-
-
-.sobre3 p{
-    font-size:1rem;
-    width:clamp(300px, 100%, 400px);
-}
-
-
-
-
-
-.sobre3 a{
-    border:3px solid green;
-    color:green;
-    padding:0 16px;
-    border-radius:8px;
-    font-size:1rem;
+.cardSobre a{
     display:flex;
     justify-content:center;
-    align-items:center;
-    flex-shrink: 0;
-    margin-top:2rem;
-    height:48px;
-    
-}
-
-.sobre3 a:hover{
-    background-color:green;
-    border:none;
-    color:white;
-    transform: scale(1.03)
+    background-color:#25D366;
+    padding:14px 28px;
+    color:var(--corTexto);
+    border-radius:8px;
 }
 
 .container-video{
@@ -939,7 +1002,7 @@ section div {
     border-radius:1rem;
     font-size:18px;
     font-weight:600;
-    margin-bottom:2rem;
+    margin-bottom:20px;
 
 }
 

@@ -1,0 +1,17 @@
+[
+    {
+        "nicho":"barbearia", "img":"barbearia.jpg", "nome":"Barbearia", "descricao":"Landing Page moderna para barbearias, com foco em destacar serviços, apresentar estilos e facilitar o agendamento de horários.", "botao":"Barbearia.html"
+    },
+    {
+        "nicho":"odontologia", "img":"odontologia.jpg", "nome":"Odontologia", "descricao":"Landing Page profissional para clínicas odontológicas, ideal para apresentar tratamentos, transmitir confiança e atrair novos pacientes.", "botao":"clinica-odontol.html"
+    },
+    {
+        "nicho":"academia", "img":"academia.jpg", "nome":"Academia", "descricao":"Landing Page dinâmica para academias, criada para destacar modalidades, apresentar benefícios e atrair novos alunos.", "botao":"treiner-Personal.html"
+    },
+    {
+        "nicho":"advocacia", "img":"advocacia.jpg", "nome":"Advocacia", "descricao":"Landing Page elegante para escritórios de advocacia, desenvolvida para apresentar especialidades, transmitir credibilidade e gerar contatos.", "botao":"advocacia.html"
+    },
+    {
+        "nicho":"hamburgueria", "img":"hamburgueria.jpg", "nome":"Hamburgueria", "descricao":"Landing Page atrativa para hamburguerias, pensada para apresentar o cardápio, despertar o apetite e incentivar pedidos.", "botao":"Hamburgueria/index.html"
+    }
+]

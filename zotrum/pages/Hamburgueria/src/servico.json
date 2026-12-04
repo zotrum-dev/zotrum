@@ -1,0 +1,13 @@
+[
+    {"cardapio":"classico", "img":"classico.jpg","preco":"R$19,99",  "descricao":"Os sabores que nunca saem de moda! Hambúrgueres deliciosos, combinações tradicionais e aquele gostinho que conquista em cada mordida.", "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."},
+
+    {"cardapio":"Artesanal","img":"artesanal.jpg", "preco":"R$32,00", "descricao":"Ingredientes selecionados, carnes suculentas e combinações especiais. Uma experiência de sabor preparada para surpreender seu paladar.",  "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."},
+
+    {"cardapio":"Especiais","img":"especial.jpg","preco":"R$25,00", "descricao":"Para quem gosta de ir além! Receitas exclusivas, ingredientes irresistíveis e combinações que transformam cada mordida em algo especial.",  "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."},
+
+    {"cardapio":"Combos","img":"combo.jpg", "preco":"R$29,99", "descricao":"Seu hambúrguer favorito acompanhado de batatas crocantes e bebidas geladas. Combinações perfeitas para aproveitar ainda mais!",  "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."},
+
+    {"cardapio":"Porções","img":"porcoes.jpg", "preco":"R$12,00", "descricao":"Acompanhamentos deliciosos para deixar seu pedido ainda melhor. Opções crocantes e saborosas para compartilhar ou aproveitar sozinho.",  "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."},
+
+    {"cardapio":"Bebidas","img":"bebida.jpg", "preco":"R$9,99", "descricao":"Para refrescar e completar seu pedido! Escolha sua bebida favorita e aproveite uma combinação perfeita do começo ao fim.",  "botao":"https://wa.me/5573981459793?text=Ol%C3%A1!%20Gostaria%20de%20saber%20mais%20sobre%20o%20card%C3%A1pio%20digital%20para%20hamburgueria."}
+]
