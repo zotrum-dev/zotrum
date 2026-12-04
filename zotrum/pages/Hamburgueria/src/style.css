@@ -154,6 +154,31 @@ body {
     overflow-x:hidden;
 }
 
+.WhtasApp{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    position: fixed;
+    top:50ch;
+    right:1rem;
+    background-color:#25d366;
+    width:4rem;
+    height:4rem;
+    border-radius:8px;
+    transition: transform 0.3s;
+    z-index:100;
+
+}
+
+.WhtasApp svg{
+    font-size:2rem;
+   
+}
+
+.WhtasApp:hover{
+    transform: scale(1.05);
+}
+
 header{
     background-color:black;
     

@@ -1,7 +1,22 @@
+import { criarIconeWhatsapp } from './componentes.js';
 import {criarCards} from './componentes.js'
 import {criarCardsOferta} from './componentes.js'
 import {criarCardsAvaliacao} from './componentes.js';
 import {criarDetails} from './componentes.js'
+
+const meuWhatsapp = [
+    {
+        link:`https://wa.me/5573981459793?text=Ol%C3%A1%21%20Vim%20pelo%20site%20e%20gostaria%20de%20conhecer%20o%20card%C3%A1pio.%20Poderia%20me%20informar%20os%20valores%20e%20as%20op%C3%A7%C3%B5es%20dispon%C3%ADveis%3F`
+    }
+]
+
+const containerWhatsapp = document.querySelector(".WhtasApp")
+
+const htmlGeraWhatsapp = meuWhatsapp.map(link => {
+    return criarIconeWhatsapp(link.link)
+})
+
+containerWhatsapp.innerHTML = htmlGeraWhatsapp.join('')
 
 const botao = document.querySelector(".menu-toggle")
 const menu = document.querySelector(".menu-nav")
