@@ -186,6 +186,7 @@ body {
 header{
     background-color:black;
     
+    
 }
 
 
@@ -318,6 +319,7 @@ h1,h2,h3{
 
 h1{
     font-size:clamp(2.2rem, 5vw, 3.3rem);
+    line-height:1.2;
     font-weight: 800;
     margin-bottom:16px;
     color:#f5f5f5;
@@ -332,12 +334,15 @@ h3{
     font-size:clamp(1.2rem, 3vw, 1.5rem);
     font-weight:600;
     margin-bottom:16px;
+    line-height:1.5;
 }
 
 p {
     max-width:800px;
     font-weight:400;
+    font-size:16px;
     color:var(--cor-texto-leve);
+    line-height:1.6;
 }
 
 section > div{
@@ -720,8 +725,12 @@ section .icone{
     margin:auto;
     transition: transform 0.3s;
     
+    
 }
 
+.CardsOferta > div h3{
+    text-align:left;
+}
 .CardsOferta > div p{
     text-align:left;
 }
@@ -878,6 +887,7 @@ section .icone{
 
 .iconeAvaliacao{
     font-size:24px;
+    padding-top:1rem;
 }
 
 .containerFAQ-CTA{

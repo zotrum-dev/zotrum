@@ -37,7 +37,7 @@ export function criarCardsAvaliacao( icone, nome, descricao, avaliacao){
     <div>
       
       <div class="textoAvaliacao">
-      <div>${icone}</div>
+      <div class="iconeAvaliacao">${icone}</div>
         <p class="p-avaliacao">${descricao}</p>
       </div>
       <div class="nomeAvaliacao">

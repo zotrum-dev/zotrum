@@ -52,9 +52,7 @@ html {
         border: none;
     }
 
-    body .whatsapp{
-        display:none;
-    }
+  
 
     header .container-header{
     max-width:1000px;
@@ -92,10 +90,19 @@ html {
 
 
 }
+    
+    body .ul-servico{
+        grid-template-columns: var(--cln);
+    }
+
     .servico .lista-servico  ul{
 
         grid-template-columns: var(--cln);
     }
+
+     .servico .Container-servico{
+        padding:2rem;
+     }
 
     .servico .blocos-Servico {
         grid-template-columns: repeat(3, auto);
@@ -244,15 +251,20 @@ header{
     right:2ch;
     bottom:2ch;
     padding:1rem;
-    color:white;
     border-radius:14px;
     background-color:#25D366;
     z-index:1;
     
 }
 
+.whatsapp a:hover{
+    background:none;
+    outline:none;
+  
+}
 .whatsapp:hover{
-    transform: scale(1.05);
+    transform: scale(1.1);
+  
 }
 
 .hero2 {
@@ -260,10 +272,6 @@ header{
     
     padding:0;
 
-   
-    
- 
-    
 
 
 }
@@ -414,22 +422,31 @@ section div {
 /* 1º container Lista de serviço pertencente a 2º seção */
 
 
-
 .lista-servico p {
     font-size: clamp(1rem, 2vw, 18px);
  
 }
 
+.iconeServico{
+    /* outline:1px solid green; */
+    padding:0;
+}
 
-.lista-servico ul {
-    list-style: none;
+.ul-servico {
+    
     display: grid;
     grid-template-columns:1fr;
-    padding: 0;
+    padding:0;
     gap: 1.5rem;
-    /* border: 1px solid gray; */
     margin-top: 4rem;
 }
+
+.ul-servico > div{
+     border: 1px solid var(--bordaCard);
+     background-color: var(--cards);
+     padding:24px;
+}
+
 
 
 
@@ -458,6 +475,8 @@ section div {
     font-size: clamp(1rem, 2vw, 18px);
 
 }
+
+
 .servico .nota-servico{
     text-align:center;
     max-width:600px;
@@ -477,26 +496,28 @@ section div {
 
 .Container-servico {
     margin-top: 10rem;
-    padding: 0;
     box-shadow: none;
+    /* outline:1px solid green; */
+   
 }
 
 .blocos-Servico {
     display: grid;
     grid-template-columns: 1fr;
+    padding:0;
     gap: 2rem;
-    padding: 0;
-    /* border: 1px solid green; */
+    /* outline:1px solid blue; */
+    
 
 
 }
 
 .blocos-Servico h4 {
     font-size: clamp(1rem, 2vw, 18px);
-    
-  
 
 }
+
+
 
 .blocos-Servico p {
     font-size: 16px;
@@ -543,14 +564,13 @@ section div {
     font-size: clamp(1.1rem, 3vw, 1.5rem);
     color: green;
     text-align:center;
+    margin:auto auto 8px auto;
+
 
 
 
 }
 
-.marker{
-    color:#25D366;
-}
 
 .servico2 #pServico {
     font-size:clamp(16px, 2vw,18px);
@@ -576,10 +596,13 @@ section div {
 
 }
 
-
+#selecao{
+    border:3px solid green;
+}
 
  .cards1{
    /* outline:1px solid green; */
+   height:39rem;
    background-color:rgb(255, 255, 255);
    list-style:none;
    border:1px solid  #e2e8f0;
@@ -604,19 +627,34 @@ section div {
     color:#0f172a;
 }
 
-.cards1 span p{
+.cards1 p{
     text-align:left;
-    margin-top:2rem;
+    
     
 }
 
-.servico3 .p-essenc{
-    padding-bottom:0.1rem;
+.cards1 ul{
+    list-style:none;
+    padding:0;
+    text-align:left;
+    /* outline:1px solid green; */
+    height:13rem;
+    
 }
 
-.servico3  .p-compl{
-    padding-bottom:0.1rem;
+.cards1 ul li {
+    text-align:left;
+    /* outline:1px solid red; */
+    margin-bottom:20px;
+    
 }
+
+.cards1 ul li::before{
+    content:"✔️";
+    color:green;
+  
+}
+
 
 .cards1  p{
 
@@ -629,7 +667,11 @@ section div {
     
 }
 
-
+.cardBotaoPlano{
+    /* outline:1px solid blue; */
+    padding:0;
+    margin-top:1.5rem;
+}
 
 .cards1 a{
     
@@ -664,7 +706,7 @@ section div {
 }
 
 .pagamento{
-    margin:auto;
+    margin:4rem auto;
     font-size:14px;
     color:#555;
     line-height: 1.6;
@@ -681,7 +723,7 @@ section div {
 .manutencao{
     /* outline:1px solid green; */
     text-align:center;
-    padding-bottom:0;
+    padding:0;
 }
 
 #pServico2 {
@@ -716,12 +758,16 @@ section div {
 }
 
 .card-manutencao > div{
-    
+    height:29rem;
     background-color:rgb(255, 255, 255);
     border:1px solid  #e2e8f0;
     box-shadow:0 4px 12px rgb(0,0,0,0,12);
     
     
+}
+
+.card-manutencao .selecao{
+    border:3px solid green;
 }
 
 .card-manutencao .card-recomendado{
@@ -730,7 +776,11 @@ section div {
     box-shadow: 0 10px 25px rgba(0,0,0,0.1);
 }
 
-
+.manutencaoTexto{
+    /* outline:1px solid green; */
+    height:8rem;
+    padding:0;
+}
 
 .card-manutencao h4 {
     
@@ -752,16 +802,22 @@ section div {
 
 }
 
-.card-manutencao .pCardM2 {
-    padding-bottom:1px;
-    /* outline:1px solid black; */
+.card-manutencao ul{
+    /* outline:1px solid red; */
+    padding:0;
+    list-style:none;
+    text-align:left;
+    height:8rem;
 }
 
-.card-manutencao .pCardM{
-    padding-bottom:0.55rem;
+.card-manutencao ul li{
+    margin-bottom:20px;
 }
 
-
+.card-manutencao ul li::before{
+    content:"✔️";
+    color:green;
+}
 
 .card-manutencao span p{
     text-align:left;
@@ -771,16 +827,21 @@ section div {
 }
 
 
+.botaoManutencao{
+    
+    /* outline:1px solid red; */
+    padding:0;
+    margin-top:2rem;
+}
 
-
-.card-manutencao a{
+.botaoManutencao a{
     display:flex;
-    align-self:stretch;
     justify-content:center;
     background-color:#25D366;
     padding:14px 28px;
     border-radius:8px;
     color:#0f172a;
+    margin-top:1rem;
     
 
 }
